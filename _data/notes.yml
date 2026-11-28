@@ -1,17 +1,36 @@
+- title: "Modern Robotics: Mechanics, Planning, and Control — Ch2 Selected Exercises"
+  date: "2026-11-28"
+  tags:
+    - "robotics"
+  drive: "https://drive.google.com/file/d/1mR7sX_D_cF85C1xWS9KtGzjPwPwBvz1d/view?usp=sharing"
+  downloadable: false
+  citation: 'Hsu, Le-Rong. "Modern Robotics: Mechanics, Planning, and Control — Ch2 Selected Exercises." Project (November 2026). https://drive.google.com/file/d/1mR7sX_D_cF85C1xWS9KtGzjPwPwBvz1d/view?usp=sharing'
+  bibtex: |
+    @misc{hsu2026modernrobotics,
+      title = {Modern Robotics: Mechanics, Planning, and Control — Ch2 Selected Exercises},
+      author = {Hsu, Le-Rong},
+      year = {2026},
+      month = {November},
+      note = {Project},
+      url = {https://drive.google.com/file/d/1mR7sX_D_cF85C1xWS9KtGzjPwPwBvz1d/view?usp=sharing}
+    }
+  abstract: |
+    Just 4 exercises included, which I believe helpful to understand the concept of degree of freedom. In the era of AI, we don't need solution manuals, but I just try to provide a human-like version of answers.
+
 - title: "Solutions to Brownian Motion, Martingales, and Stochastic Calculus (sample version)"
   date: "2026-07-04"
   tags: 
     - "stochastic calculus"
   drive: "https://drive.google.com/file/d/13kJQX8Nbu3XNwgspSNtqbbK_k52PjqzY/view?usp=share_link"
   downloadable: false
-  citation: 'Hsu, Le-Rong. "Solutions to Brownian Motion, Martingales, and Stochastic Calculus (sample version)." Math project (July 2026). https://drive.google.com/file/d/13kJQX8Nbu3XNwgspSNtqbbK_k52PjqzY/view?usp=share_link'
+  citation: 'Hsu, Le-Rong. "Solutions to Brownian Motion, Martingales, and Stochastic Calculus (sample version)." Project (July 2026). https://drive.google.com/file/d/13kJQX8Nbu3XNwgspSNtqbbK_k52PjqzY/view?usp=share_link'
   bibtex: |
     @misc{hsu2026brownian,
       title = {Solutions to Brownian Motion, Martingales, and Stochastic Calculus (sample version)},
       author = {Hsu, Le-Rong},
       year = {2026},
       month = {July},
-      note = {Math project},
+      note = {Project},
       url = {https://drive.google.com/file/d/13kJQX8Nbu3XNwgspSNtqbbK_k52PjqzY/view?usp=share_link}
     }
   abstract: |
@@ -23,14 +42,14 @@
     - "optimal transport"
   drive: "https://drive.google.com/file/d/1iBTLbO0jwdAVWTnsq_KRtLTwt7pXsfiy/view?usp=sharing"
   downloadable: false
-  citation: 'Hsu, Le-Rong. "A Note on Curvature-Dimension Conditions and L1 Optimal Transport." Math project (June 2026). https://drive.google.com/file/d/1iBTLbO0jwdAVWTnsq_KRtLTwt7pXsfiy/view?usp=sharing'
+  citation: 'Hsu, Le-Rong. "A Note on Curvature-Dimension Conditions and L1 Optimal Transport." Project (June 2026). https://drive.google.com/file/d/1iBTLbO0jwdAVWTnsq_KRtLTwt7pXsfiy/view?usp=sharing'
   bibtex: |
     @misc{hsu2026curvaturedimension,
       title = {A Note on Curvature-Dimension Conditions and L1 Optimal Transport},
       author = {Hsu, Le-Rong},
       year = {2026},
       month = {June},
-      note = {Math project},
+      note = {Project},
       url = {https://drive.google.com/file/d/1iBTLbO0jwdAVWTnsq_KRtLTwt7pXsfiy/view?usp=sharing}
     }
   abstract: |

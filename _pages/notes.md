@@ -1,10 +1,10 @@
 ---
 layout: default
-title: math projects
-permalink: /math-projects/
+title: projects
+permalink: /projects/
 ---
 <div class="notes-page">
-  <h1 class="page-title">math projects</h1>
+  <h1 class="page-title">projects</h1>
 
   <div class="pub-list">
     {% for note in site.data.notes %}
