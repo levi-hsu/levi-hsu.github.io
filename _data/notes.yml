@@ -6,15 +6,8 @@
   drive: "https://drive.google.com/file/d/1N-2gHlBWjryOqTX0vP7sbevULeE8Qc37/view?usp=sharing"
   downloadable: false
   citation: 'Hsu, Le-Rong. "NTU Math Undergraduate Transfer Exam 2026, Calculus A: Partial Solutions." Exercises (December 2026). https://drive.google.com/file/d/1N-2gHlBWjryOqTX0vP7sbevULeE8Qc37/view?usp=sharing'
-  bibtex: |
-    @misc{hsu2026ntutransfer,
-      title = {NTU Math Undergraduate Transfer Exam 2026, Calculus A: Partial Solutions},
-      author = {Hsu, Le-Rong},
-      year = {2026},
-      month = {December},
-      note = {Exercises},
-      url = {https://drive.google.com/file/d/1N-2gHlBWjryOqTX0vP7sbevULeE8Qc37/view?usp=sharing}
-    }
+  abstract: |
+    This is personal solution. If you find any mistakes or want to give any suggestions, just write an email to let me know.
 
 - title: "Modern Robotics: Mechanics, Planning, and Control — Ch2 Selected Exercises"
   date: "2026-11-28"
