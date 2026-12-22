@@ -1,7 +1,7 @@
 ---
 layout: page
 title: Free help
-description: "Free educational and academic help for students with limited local resources, including tutoring and graduate school application sharing."
+description: "Free educational and academic help for students with limited local resources, including tutoring, graduate school application sharing, and learning partner sessions."
 permalink: /free-help/
 ---
 
@@ -81,6 +81,7 @@ permalink: /free-help/
       <ul>
         <li>家教：若您無法負擔高額的家教費用，我可以幫您 (但請先閱讀以下資訊)。</li>
         <li>申請學校經驗分享。</li>
+        <li>學習夥伴：您可以分享自己學到的內容，我會聆聽、提問，並給予回饋。</li>
       </ul>
     </section>
 
