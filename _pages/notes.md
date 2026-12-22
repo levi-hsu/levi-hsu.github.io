@@ -1,86 +1,29 @@
 ---
 layout: default
-title: projects
-permalink: /projects/
+title: math
+permalink: /math/
 ---
 <div class="notes-page">
-  <h1 class="page-title">projects</h1>
+  <h1 class="page-title">math</h1>
 
+  {% assign projects = site.data.notes | where: "category", "projects" %}
+  {% assign exercises = site.data.notes | where: "category", "exercises" %}
+
+  {% if projects.size > 0 %}
+  <h2 class="notes-section-title" id="projects">projects</h2>
   <div class="pub-list">
-    {% for note in site.data.notes %}
-    <div class="pub-entry">
-
-      <!-- Note thumbnail — uncomment and set note.image to enable
-      {% if note.image and note.image != "" %}
-      <div class="pub-image">
-        <img src="{{ note.image | relative_url }}" alt="{{ note.title }}">
-      </div>
-      {% endif %}
-      -->
-
-      <!-- Note details -->
-      <div class="pub-details">
-        <h3 class="pub-title">{{ note.title }}</h3>
-
-        <p class="pub-venue">
-          <em>{{ note.date | date: "%B %Y" }}</em>
-        </p>
-
-        {% if note.tags or note.downloadable == true or note.downloadable == false %}
-        <div class="note-tags">
-          {% for tag in note.tags %}<span class="tag">{{ tag }}</span>{% endfor %}
-          {% if note.downloadable == true or note.downloadable == false %}
-            {% if note.downloadable %}
-            <span class="tag availability-tag availability-tag-downloadable">Downloadable</span>
-            {% else %}
-            <span class="tag availability-tag availability-tag-unavailable">Not Downloadable</span>
-            {% endif %}
-          {% endif %}
-        </div>
-        {% endif %}
-
-        <!-- Links -->
-        <div class="pub-links">
-          {% if note.drive and note.drive != "" %}
-          <a class="btn-link" href="{{ note.drive }}" target="_blank">
-            <i class="bi bi-google" style="font-size:0.75em; margin-right:2px;"></i>Drive
-          </a>
-          {% endif %}
-          {% if note.bibtex %}
-          <div class="citation-hover">
-            <button class="btn-link citation-trigger" type="button">BIB</button>
-            <div class="citation-card" role="tooltip">
-              <span class="citation-card-label">BibTeX</span>
-              <div class="citation-code">
-                <button class="citation-copy citation-copy-corner" type="button" data-copy="{{ note.bibtex | escape }}">copy</button>
-                <pre>{{ note.bibtex | escape }}</pre>
-              </div>
-            </div>
-          </div>
-          {% endif %}
-        </div>
-
-        <!-- Abstract -->
-        {% if note.abstract and note.abstract != "" %}
-        <div class="pub-abstract">
-          <p>{{ note.abstract | strip | newline_to_br }}</p>
-        </div>
-        {% endif %}
-
-        <!-- Update log -->
-        {% if note.updates and note.updates.size > 0 %}
-        <div class="update-log">
-          <span class="update-log-label">Updates</span>
-          <ul class="update-log-list">
-            {% for u in note.updates %}
-            <li><span class="update-log-date">{{ u.date | date: "%b %-d, %Y" }}</span> {{ u.note }}</li>
-            {% endfor %}
-          </ul>
-        </div>
-        {% endif %}
-      </div>
-
-    </div>
+    {% for note in projects %}
+    {% include note-entry.html note=note %}
     {% endfor %}
   </div>
+  {% endif %}
+
+  {% if exercises.size > 0 %}
+  <h2 class="notes-section-title" id="exercises">exercises</h2>
+  <div class="pub-list">
+    {% for note in exercises %}
+    {% include note-entry.html note=note %}
+    {% endfor %}
+  </div>
+  {% endif %}
 </div>

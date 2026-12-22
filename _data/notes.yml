@@ -1,17 +1,36 @@
+- title: "NTU Math Undergraduate Transfer Exam 2026, Calculus A: Partial Solutions"
+  date: "2026-12-22"
+  category: "exercises"
+  tags:
+    - "calculus"
+  drive: "https://drive.google.com/file/d/1N-2gHlBWjryOqTX0vP7sbevULeE8Qc37/view?usp=sharing"
+  downloadable: false
+  citation: 'Hsu, Le-Rong. "NTU Math Undergraduate Transfer Exam 2026, Calculus A: Partial Solutions." Exercises (December 2026). https://drive.google.com/file/d/1N-2gHlBWjryOqTX0vP7sbevULeE8Qc37/view?usp=sharing'
+  bibtex: |
+    @misc{hsu2026ntutransfer,
+      title = {NTU Math Undergraduate Transfer Exam 2026, Calculus A: Partial Solutions},
+      author = {Hsu, Le-Rong},
+      year = {2026},
+      month = {December},
+      note = {Exercises},
+      url = {https://drive.google.com/file/d/1N-2gHlBWjryOqTX0vP7sbevULeE8Qc37/view?usp=sharing}
+    }
+
 - title: "Modern Robotics: Mechanics, Planning, and Control — Ch2 Selected Exercises"
   date: "2026-11-28"
+  category: "exercises"
   tags:
     - "robotics"
   drive: "https://drive.google.com/file/d/1mR7sX_D_cF85C1xWS9KtGzjPwPwBvz1d/view?usp=sharing"
   downloadable: false
-  citation: 'Hsu, Le-Rong. "Modern Robotics: Mechanics, Planning, and Control — Ch2 Selected Exercises." Project (November 2026). https://drive.google.com/file/d/1mR7sX_D_cF85C1xWS9KtGzjPwPwBvz1d/view?usp=sharing'
+  citation: 'Hsu, Le-Rong. "Modern Robotics: Mechanics, Planning, and Control — Ch2 Selected Exercises." Exercises (November 2026). https://drive.google.com/file/d/1mR7sX_D_cF85C1xWS9KtGzjPwPwBvz1d/view?usp=sharing'
   bibtex: |
     @misc{hsu2026modernrobotics,
       title = {Modern Robotics: Mechanics, Planning, and Control — Ch2 Selected Exercises},
       author = {Hsu, Le-Rong},
       year = {2026},
       month = {November},
-      note = {Project},
+      note = {Exercises},
       url = {https://drive.google.com/file/d/1mR7sX_D_cF85C1xWS9KtGzjPwPwBvz1d/view?usp=sharing}
     }
   abstract: |
@@ -19,6 +38,7 @@
 
 - title: "Solutions to Brownian Motion, Martingales, and Stochastic Calculus (sample version)"
   date: "2026-07-04"
+  category: "projects"
   tags: 
     - "stochastic calculus"
   drive: "https://drive.google.com/file/d/13kJQX8Nbu3XNwgspSNtqbbK_k52PjqzY/view?usp=share_link"
@@ -38,6 +58,7 @@
 
 - title: "A Note on Curvature-Dimension Conditions and $L^1$ Optimal Transport"
   date: "2026-06-02"
+  category: "projects"
   tags:
     - "optimal transport"
   drive: "https://drive.google.com/file/d/1iBTLbO0jwdAVWTnsq_KRtLTwt7pXsfiy/view?usp=sharing"
