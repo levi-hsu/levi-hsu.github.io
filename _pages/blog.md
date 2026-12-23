@@ -2,6 +2,7 @@
 layout: default
 title: blog
 permalink: /blog/
+published: false
 ---
 <div class="blog-page">
   <h1 class="page-title">blog</h1>

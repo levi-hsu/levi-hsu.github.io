@@ -67,8 +67,8 @@ nav:
     url: /
   - name: research
     url: /research/
-  - name: blog
-    url: /blog/
+  # - name: blog
+  #   url: /blog/
   - name: math
     url: /math/
   - name: free help

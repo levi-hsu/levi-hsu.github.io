@@ -2,6 +2,7 @@
 layout: post
 title: "SFT vs. RL for Text-to-SQL: A Controlled Comparison at 3B Scale"
 date: 2026-08-13
+published: false
 tags:
   - LLM
   - fine-tuning
