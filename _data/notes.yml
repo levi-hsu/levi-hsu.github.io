@@ -17,15 +17,6 @@
   drive: "https://drive.google.com/file/d/1mR7sX_D_cF85C1xWS9KtGzjPwPwBvz1d/view?usp=sharing"
   downloadable: false
   citation: 'Hsu, Le-Rong. "Modern Robotics: Mechanics, Planning, and Control — Ch2 Selected Exercises." Exercises (November 2026). https://drive.google.com/file/d/1mR7sX_D_cF85C1xWS9KtGzjPwPwBvz1d/view?usp=sharing'
-  bibtex: |
-    @misc{hsu2026modernrobotics,
-      title = {Modern Robotics: Mechanics, Planning, and Control — Ch2 Selected Exercises},
-      author = {Hsu, Le-Rong},
-      year = {2026},
-      month = {November},
-      note = {Exercises},
-      url = {https://drive.google.com/file/d/1mR7sX_D_cF85C1xWS9KtGzjPwPwBvz1d/view?usp=sharing}
-    }
   abstract: |
     Just 4 exercises included, which I believe helpful to understand the concept of degree of freedom. In the era of AI, we don't need solution manuals, but I just try to provide a human-like version of answers.
 
@@ -37,15 +28,6 @@
   drive: "https://drive.google.com/file/d/13kJQX8Nbu3XNwgspSNtqbbK_k52PjqzY/view?usp=share_link"
   downloadable: false
   citation: 'Hsu, Le-Rong. "Solutions to Brownian Motion, Martingales, and Stochastic Calculus (sample version)." Project (July 2026). https://drive.google.com/file/d/13kJQX8Nbu3XNwgspSNtqbbK_k52PjqzY/view?usp=share_link'
-  bibtex: |
-    @misc{hsu2026brownian,
-      title = {Solutions to Brownian Motion, Martingales, and Stochastic Calculus (sample version)},
-      author = {Hsu, Le-Rong},
-      year = {2026},
-      month = {July},
-      note = {Project},
-      url = {https://drive.google.com/file/d/13kJQX8Nbu3XNwgspSNtqbbK_k52PjqzY/view?usp=share_link}
-    }
   abstract: |
     Full version is upcoming.
 
@@ -57,15 +39,6 @@
   drive: "https://drive.google.com/file/d/1iBTLbO0jwdAVWTnsq_KRtLTwt7pXsfiy/view?usp=sharing"
   downloadable: false
   citation: 'Hsu, Le-Rong. "A Note on Curvature-Dimension Conditions and L1 Optimal Transport." Project (June 2026). https://drive.google.com/file/d/1iBTLbO0jwdAVWTnsq_KRtLTwt7pXsfiy/view?usp=sharing'
-  bibtex: |
-    @misc{hsu2026curvaturedimension,
-      title = {A Note on Curvature-Dimension Conditions and L1 Optimal Transport},
-      author = {Hsu, Le-Rong},
-      year = {2026},
-      month = {June},
-      note = {Project},
-      url = {https://drive.google.com/file/d/1iBTLbO0jwdAVWTnsq_KRtLTwt7pXsfiy/view?usp=sharing}
-    }
   abstract: |
     These notes study the curvature-dimension condition \(\text{CD}(K,N)\) and its connection to \(L^1\) optimal transport. After reviewing Kantorovich duality and Brenier's theorem, I derive \(\text{CD}(K,N)\) for Riemannian manifolds via Ricci curvature — covering the Jacobian of the exponential map, Bochner's formula, and the \(\Gamma_2\) calculus — as motivation for the metric measure space formulation. Examples include the one-dimensional and spherical cases. I also note that \(\text{CD}(K,N)\) bounds for von Mises-Fisher distributions appear to be absent from the literature. The notes close with measure disintegration and transport sets in the \(L^1\) setting. This document is a huge effort but is not perfect either. Any correction is welcome.
   # updates:

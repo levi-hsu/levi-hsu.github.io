@@ -33,9 +33,11 @@
         <!-- Links -->
         <div class="pub-links">
           {% if note.drive and note.drive != "" %}
-          <a class="btn-link" href="{{ note.drive }}" target="_blank">
+          {% comment %} URL is stored reversed; main.js restores it only on click, so crawlers see no link. {% endcomment %}
+          <button class="btn-link" type="button" data-ref="{{ note.drive | split: '' | reverse | join: '' | escape }}" aria-label="Open {{ note.title | escape }} in Google Drive (new tab)">
             <i class="bi bi-google" style="font-size:0.75em; margin-right:2px;"></i>Drive
-          </a>
+          </button>
+          <noscript>JavaScript is needed to open this file, or email me for access.</noscript>
           {% endif %}
           {% if note.bibtex %}
           <div class="citation-hover">

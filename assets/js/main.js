@@ -26,6 +26,16 @@
   });
 })();
 
+/* ── Drive buttons: URL is stored reversed and restored only on click ── */
+(function () {
+  document.querySelectorAll('button[data-ref]').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var url = btn.dataset.ref.split('').reverse().join('');
+      window.open(url, '_blank', 'noopener');
+    });
+  });
+})();
+
 /* ── Theme Toggle ── */
 (function () {
   const root = document.documentElement;
