@@ -1,7 +1,7 @@
 ---
 layout: page
 title: Free help
-description: "Free educational and academic help for students with limited local resources, including tutoring, graduate school application sharing, and learning partner sessions."
+description: "Free educational and academic help for students with limited local resources, including tutoring and graduate school application sharing."
 permalink: /free-help/
 ---
 
